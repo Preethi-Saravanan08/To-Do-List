@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo List App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Todo List</h1>
+
+    <!-- Form -->
+    <form id="task-form">
+      <input type="text" id="task-name" placeholder="Enter Task Name" required>
+      <input type="date" id="start-date" required>
+      <input type="date" id="due-date" required>
+      <select id="priority">
+        <option value="High">High</option>
+        <option value="Medium" selected>Medium</option>
+        <option value="Low">Low</option>
+      </select>
+      <button type="submit" class="btn">Add</button>
+    </form>
+
+    <!-- Table -->
+    <table id="task-table">
+      <thead>
+        <tr>
+          <th>Task Name</th>
+          <th>Start Date</th>
+          <th>Due Date</th>
+          <th>Priority</th>
+          <th>Status</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="task-list">
+        <!-- Dynamic rows will be inserted here -->
+      </tbody>
+    </table>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
